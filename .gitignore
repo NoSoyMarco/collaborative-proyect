@@ -1,0 +1,5 @@
+# Ignorar archivos de log
+*.log
+
+#Ignorar carpeta no respaldar
+no_respaldar/
